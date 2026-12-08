@@ -1,0 +1,20 @@
+{
+  "name": "rtmlib_flip",
+  "package": "rtmlib-flip",
+  "version": "1.0.0",
+  "title": "مكتبة rtmlib_flip — مكتبة rtmlib للغة APL للغة APL",
+  "description": "مكتبة rtmlib للغة APL. كلمات عربية للغة APL تلف حزمة rtmlib.",
+  "entry": "rtmlib_flip_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rtmlib-flip"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rtmlib_flip"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rtmlib_flip"
+}
